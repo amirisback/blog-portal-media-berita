@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Jurnal Nusantara",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -31,28 +31,28 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
-    "templates": "Template",
-    "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "title": "Jurnal Nusantara",
+    "subtitle": "Analisis jernih bisnis lokal, teknologi terapan, ekonomi kreatif, dan karier Indonesia.",
+    "description": "Laporan editorial mendalam dan panduan praktis yang disusun redaksi untuk pembaca organik dan pengambil keputusan.",
+    "templates": "Kategori",
+    "learning": "Pencarian",
+    "deployNow": "Mulai Membaca",
+    "documentation": "Indeks Artikel"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "Jurnal Nusantara — Portal Media & Berita Digital Indonesia",
+    "description": "Liputan mendalam bisnis lokal, teknologi terapan, ekonomi kreatif, dan panduan karier Indonesia. Cepat dibaca, terstruktur, dan bebas gangguan."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, artikel atau halaman yang Anda cari tidak tersedia atau telah dipindahkan.",
     "serverError": "Kesalahan Server",
     "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} Jurnal Nusantara. Hak cipta dilindungi.",
+    "madeWith": "Disusun oleh Redaksi"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",
@@ -74,5 +74,99 @@
     "errorInvalidNumber": "Silakan masukkan angka positif yang valid.",
     "errorEmptyText": "Teks tidak boleh kosong.",
     "success": "Sukses!"
+  },
+  "portal": {
+    "editionLabel": "Edisi Digital Indonesia",
+    "tagline": "Bisnis Lokal · Teknologi Terapan · Ekonomi Kreatif · Karier",
+    "featuredLabel": "Laporan Utama",
+    "secondaryLabel": "Sorotan Redaksi",
+    "latestTitle": "Artikel Terbaru",
+    "latestSubtitle": "Liputan terbaru lintas meja redaksi dengan riset dan panduan praktis.",
+    "trendingTitle": "Terpopuler Pekan Ini",
+    "categoryExplore": "Jelajahi Semua",
+    "popularTags": "Topik Populer",
+    "savedNav": "Tersimpan",
+    "searchPlaceholder": "Cari artikel, topik, atau kata kunci...",
+    "editorialStandards": "Standar Redaksi & Transparansi Iklan",
+    "editorialNote": "Seluruh konten berbayar atau kerja sama sponsor selalu diberi label tegas Sponsored / Iklan untuk menjaga independensi redaksi.",
+    "minutesRead": "{count} mnt baca",
+    "viewsCount": "{count} dibaca",
+    "readMore": "Baca Selengkapnya",
+    "authorsHeading": "Meja Redaksi",
+    "categoriesHeading": "Rubrik Utama",
+    "quickLinksHeading": "Navigasi"
+  },
+  "article": {
+    "tocTitle": "Daftar Isi",
+    "keyTakeaways": "Ringkasan Utama",
+    "publishedLabel": "Terbit",
+    "updatedLabel": "Diperbarui",
+    "bookmarkSave": "Simpan Bacaan",
+    "bookmarkSaved": "Tersimpan",
+    "shareLabel": "Bagikan",
+    "copyLink": "Salin Tautan",
+    "copied": "Tautan disalin",
+    "writtenBy": "Ditulis oleh",
+    "viewProfile": "Lihat profil & arsip tulisan",
+    "relatedTitle": "Baca Juga",
+    "tagsLabel": "Topik Terkait",
+    "readingProgressLabel": "Progres membaca artikel"
+  },
+  "category": {
+    "allCategories": "Semua Rubrik",
+    "articleCount": "{count} artikel terbit",
+    "pageLabel": "Halaman {page} dari {total}",
+    "prevPage": "Sebelumnya",
+    "nextPage": "Berikutnya",
+    "emptyState": "Belum ada artikel di rubrik ini."
+  },
+  "search": {
+    "title": "Cari Artikel & Arsip",
+    "subtitle": "Temukan liputan berdasarkan kata kunci, kategori, topik populer, atau urutan bacaan terpopuler.",
+    "inputLabel": "Kata kunci pencarian",
+    "inputPlaceholder": "Contoh: kopi, AI, Core Web Vitals, remote...",
+    "categoryFilterLabel": "Filter Rubrik",
+    "sortLabel": "Urutkan",
+    "sortLatest": "Terbaru",
+    "sortPopular": "Terpopuler",
+    "resultCount": "Menampilkan {count} artikel",
+    "emptyTitle": "Tidak ada artikel yang cocok",
+    "emptyDescription": "Coba gunakan kata kunci lebih singkat atau hapus filter kategori yang sedang aktif.",
+    "resetFilter": "Reset Pencarian",
+    "activeTag": "Tag aktif:"
+  },
+  "author": {
+    "profileEyebrow": "Profil Redaksi",
+    "experienceLabel": "{years} tahun pengalaman liputan",
+    "beatLabel": "Fokus Liputan",
+    "locationLabel": "Lokasi",
+    "credentialsTitle": "Latar & Kredensial (E-E-A-T)",
+    "archiveTitle": "Arsip Tulisan",
+    "totalArticles": "{count} artikel diterbitkan"
+  },
+  "bookmarks": {
+    "title": "Bacaan Tersimpan",
+    "subtitle": "Daftar artikel yang Anda simpan di perangkat ini untuk dibaca nanti.",
+    "emptyTitle": "Belum ada artikel tersimpan",
+    "emptyDescription": "Tekan tombol Simpan Bacaan pada halaman artikel untuk menambahkannya ke daftar ini.",
+    "browseArticles": "Jelajahi Artikel",
+    "remove": "Hapus dari tersimpan",
+    "clearAll": "Hapus Semua",
+    "savedCount": "{count} artikel tersimpan",
+    "privacyNote": "Daftar ini disimpan secara lokal di browser Anda (localStorage) tanpa perlu membuat akun."
+  },
+  "newsletter": {
+    "eyebrow": "Buletin Mingguan",
+    "title": "Ringkasan Editorial Setiap Selasa Pagi",
+    "description": "Dapatkan tiga analisis pilihan tentang bisnis lokal, teknologi terapan, dan tren karier langsung di kotak masuk Anda. Tanpa spam.",
+    "placeholder": "nama@perusahaan.co.id",
+    "submit": "Berlangganan",
+    "invalidEmail": "Masukkan alamat email yang valid.",
+    "successMessage": "Terima kasih. Alamat {email} terdaftar pada edisi simulasi buletin berikutnya.",
+    "privacyNote": "Dapat berhenti berlangganan kapan saja."
+  },
+  "ads": {
+    "sponsoredBadge": "Sponsored / Iklan",
+    "disclosure": "Ruang mitra berbayar — terpisah dari keputusan redaksi."
   }
 }

@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Jurnal Nusantara",
     "loading": "Loading...",
     "error": "An error occurred",
     "retry": "Retry",
@@ -31,28 +31,28 @@
     "system": "System"
   },
   "home": {
-    "title": "Welcome",
-    "subtitle": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to",
-    "templates": "Templates",
-    "learning": "Learning Center",
-    "deployNow": "Deploy Now",
-    "documentation": "Documentation"
+    "title": "Jurnal Nusantara",
+    "subtitle": "Clear analysis on local business, applied technology, creative economy, and Indonesian careers.",
+    "description": "In-depth editorial reports and practical guides crafted for organic readers and decision makers.",
+    "templates": "Categories",
+    "learning": "Search",
+    "deployNow": "Start Reading",
+    "documentation": "Article Index"
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Progressive Web Application"
+    "title": "Jurnal Nusantara — Digital Media & News Portal",
+    "description": "In-depth coverage on local business, applied technology, creative economy, and practical career guides across Indonesia."
   },
   "error": {
     "notFound": "Page not found",
-    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "notFoundDescription": "Sorry, the article or page you are looking for is unavailable or has moved.",
     "serverError": "Server Error",
     "serverErrorDescription": "A server error occurred. Please try again later.",
     "goHome": "Go to Homepage"
   },
   "footer": {
-    "copyright": "© {year} Amir App. All rights reserved.",
-    "madeWith": "Made with"
+    "copyright": "© {year} Jurnal Nusantara. All rights reserved.",
+    "madeWith": "Curated by Editorial"
   },
   "demo": {
     "title": "ID Encryption & Obfuscation",
@@ -74,5 +74,99 @@
     "errorInvalidNumber": "Please enter a valid positive number.",
     "errorEmptyText": "Text cannot be empty.",
     "success": "Success!"
+  },
+  "portal": {
+    "editionLabel": "Indonesia Digital Edition",
+    "tagline": "Local Business · Applied Tech · Creative Economy · Careers",
+    "featuredLabel": "Lead Report",
+    "secondaryLabel": "Editorial Highlights",
+    "latestTitle": "Latest Articles",
+    "latestSubtitle": "Recent coverage across desks with research and practical takeaways.",
+    "trendingTitle": "Trending This Week",
+    "categoryExplore": "Explore All",
+    "popularTags": "Popular Topics",
+    "savedNav": "Saved",
+    "searchPlaceholder": "Search articles, topics, or keywords...",
+    "editorialStandards": "Editorial Standards & Ad Transparency",
+    "editorialNote": "All paid placements or sponsored partnerships are explicitly labelled Sponsored / Iklan to preserve editorial independence.",
+    "minutesRead": "{count} min read",
+    "viewsCount": "{count} reads",
+    "readMore": "Read Article",
+    "authorsHeading": "Editorial Desk",
+    "categoriesHeading": "Primary Sections",
+    "quickLinksHeading": "Navigation"
+  },
+  "article": {
+    "tocTitle": "Table of Contents",
+    "keyTakeaways": "Key Takeaways",
+    "publishedLabel": "Published",
+    "updatedLabel": "Updated",
+    "bookmarkSave": "Save Article",
+    "bookmarkSaved": "Saved",
+    "shareLabel": "Share",
+    "copyLink": "Copy Link",
+    "copied": "Link copied",
+    "writtenBy": "Written by",
+    "viewProfile": "View profile & archive",
+    "relatedTitle": "Related Reading",
+    "tagsLabel": "Related Topics",
+    "readingProgressLabel": "Article reading progress"
+  },
+  "category": {
+    "allCategories": "All Sections",
+    "articleCount": "{count} articles published",
+    "pageLabel": "Page {page} of {total}",
+    "prevPage": "Previous",
+    "nextPage": "Next",
+    "emptyState": "No articles available in this section yet."
+  },
+  "search": {
+    "title": "Search Articles & Archive",
+    "subtitle": "Find stories by keyword, category, popular tag, or reading popularity.",
+    "inputLabel": "Search keyword",
+    "inputPlaceholder": "Example: coffee, AI, Core Web Vitals, remote...",
+    "categoryFilterLabel": "Filter Section",
+    "sortLabel": "Sort",
+    "sortLatest": "Latest",
+    "sortPopular": "Most Popular",
+    "resultCount": "Showing {count} articles",
+    "emptyTitle": "No matching articles found",
+    "emptyDescription": "Try a shorter keyword or clear the active category filter.",
+    "resetFilter": "Reset Search",
+    "activeTag": "Active tag:"
+  },
+  "author": {
+    "profileEyebrow": "Editorial Profile",
+    "experienceLabel": "{years} years reporting experience",
+    "beatLabel": "Coverage Beat",
+    "locationLabel": "Location",
+    "credentialsTitle": "Background & Credentials (E-E-A-T)",
+    "archiveTitle": "Published Archive",
+    "totalArticles": "{count} articles published"
+  },
+  "bookmarks": {
+    "title": "Saved Reading",
+    "subtitle": "Articles saved on this device to read later.",
+    "emptyTitle": "No saved articles yet",
+    "emptyDescription": "Click Save Article on any story page to add it to this reading list.",
+    "browseArticles": "Browse Articles",
+    "remove": "Remove from saved",
+    "clearAll": "Clear All",
+    "savedCount": "{count} saved articles",
+    "privacyNote": "Stored locally in your browser (localStorage) with no account required."
+  },
+  "newsletter": {
+    "eyebrow": "Weekly Dispatch",
+    "title": "Editorial Briefing Every Tuesday Morning",
+    "description": "Receive three curated analyses on local business, applied tech, and career trends in your inbox. Zero spam.",
+    "placeholder": "name@company.com",
+    "submit": "Subscribe",
+    "invalidEmail": "Please enter a valid email address.",
+    "successMessage": "Thank you. {email} is registered for the simulated upcoming dispatch.",
+    "privacyNote": "Unsubscribe anytime."
+  },
+  "ads": {
+    "sponsoredBadge": "Sponsored / Iklan",
+    "disclosure": "Paid partner placement — independent from editorial decisions."
   }
 }

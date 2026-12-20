@@ -1,16 +1,60 @@
 import type { MetadataRoute } from "next";
 import { seoConfig } from "@/lib/seo";
-
-// Add all your static routes here
-const staticRoutes = [
-  "", // Homepage
-];
+import {
+  getAllArticles,
+  getAllAuthors,
+  getAllCategories,
+} from "@/lib/articles";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return staticRoutes.map((route) => ({
-    url: `${seoConfig.siteUrl}${route}`,
-    lastModified: new Date(),
-    changeFrequency: route === "" ? "daily" : "weekly",
-    priority: route === "" ? 1 : 0.8,
-  }));
+  const now = new Date();
+
+  const staticEntries: MetadataRoute.Sitemap = [
+    {
+      url: seoConfig.siteUrl,
+      lastModified: now,
+      changeFrequency: "daily",
+      priority: 1,
+    },
+    {
+      url: `${seoConfig.siteUrl}/cari`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.6,
+    },
+  ];
+
+  const categoryEntries: MetadataRoute.Sitemap = getAllCategories().map(
+    (category) => ({
+      url: `${seoConfig.siteUrl}/kategori/${category.slug}`,
+      lastModified: now,
+      changeFrequency: "daily",
+      priority: 0.85,
+    })
+  );
+
+  const articleEntries: MetadataRoute.Sitemap = getAllArticles().map(
+    (article) => ({
+      url: `${seoConfig.siteUrl}/artikel/${article.slug}`,
+      lastModified: new Date(article.updatedAt),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    })
+  );
+
+  const authorEntries: MetadataRoute.Sitemap = getAllAuthors().map(
+    (author) => ({
+      url: `${seoConfig.siteUrl}/penulis/${author.slug}`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    })
+  );
+
+  return [
+    ...staticEntries,
+    ...categoryEntries,
+    ...articleEntries,
+    ...authorEntries,
+  ];
 }

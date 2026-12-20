@@ -8,6 +8,7 @@ mock.module("server-only", () => ({}));
 mock.module("next/font/google", () => ({
   Geist: () => ({ variable: "--font-geist-sans" }),
   Geist_Mono: () => ({ variable: "--font-geist-mono" }),
+  Newsreader: () => ({ variable: "--font-newsreader" }),
 }));
 
 const mockCookieStore = {

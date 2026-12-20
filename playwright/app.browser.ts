@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
-test.describe("Next.js App Browser E2E", () => {
-  test("homepage renders main heading, demo link, and health endpoint", async ({
+test.describe("Jurnal Nusantara Browser E2E", () => {
+  test("homepage renders masthead, featured headline, and health endpoint", async ({
     page,
     request,
   }) => {
@@ -12,7 +12,10 @@ test.describe("Next.js App Browser E2E", () => {
 
     await page.goto("/");
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page.getByRole("link", { name: "Demo Page" })).toBeVisible();
+    await expect(page.getByText("Jurnal").first()).toBeVisible();
+    await expect(
+      page.getByRole("link", { name: /Bisnis Lokal/i }).first()
+    ).toBeVisible();
   });
 
   test("404 fallback page renders cleanly for unknown routes", async ({
@@ -24,17 +27,20 @@ test.describe("Next.js App Browser E2E", () => {
     await expect(page.locator('a[href="/"]')).toBeVisible();
   });
 
-  test("demo encryption page obfuscates ID via Server Actions", async ({
+  test("article detail, category archive, and search flow work cleanly", async ({
     page,
   }) => {
-    await page.goto("/demo-encryption");
-    await expect(page.locator("h1")).toBeVisible();
+    await page.goto("/kategori/bisnis-lokal");
+    await expect(page.locator("h1")).toContainText(/Bisnis Lokal/i);
 
-    const sqidsInput = page.getByPlaceholder(/12345/);
-    await sqidsInput.fill("12345");
-    await page
-      .getByRole("button", { name: /Samarkan ID|Obfuscate ID/i })
-      .click();
-    await expect(page.getByText("Encoded")).toBeVisible();
+    await page.goto("/artikel/umkm-kopi-lokal-ekspor");
+    await expect(page.locator("h1")).toContainText(/UMKM Kopi Lokal/i);
+    await expect(
+      page.getByRole("button", { name: /Simpan Bacaan/i })
+    ).toBeVisible();
+
+    await page.goto("/cari?q=kopi");
+    await expect(page.locator("h1")).toContainText(/Cari Artikel/i);
+    await expect(page.getByText(/UMKM Kopi Lokal/i)).toBeVisible();
   });
 });

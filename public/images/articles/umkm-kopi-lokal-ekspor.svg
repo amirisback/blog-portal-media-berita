@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="BISNIS LOKAL">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#e8dcc8"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#231914" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect x="52" y="48" width="1096" height="579" fill="none" stroke="#231914" stroke-opacity="0.16" stroke-width="1.5"/>
+  <rect x="52" y="48" width="108" height="6" fill="#991b1b"/>
+  <text x="72" y="102" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" font-weight="700" letter-spacing="3" fill="#991b1b">BISNIS LOKAL</text>
+  <text x="72" y="138" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" letter-spacing="2" fill="#231914" opacity="0.58">01 · EKSPOR & RANTAI PASOK</text>
+  <g>
+      <circle cx="900" cy="330" r="195" fill="#e0cdb2" opacity="0.7"/>
+      <rect x="740" y="210" width="320" height="240" rx="18" fill="#fcfcfa" stroke="#231914" stroke-width="2.5"/>
+      <path d="M790 360 C820 270, 880 260, 910 330 C940 245, 995 250, 1020 295" fill="none" stroke="#991b1b" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="910" cy="330" r="10" fill="#991b1b"/>
+      <circle cx="1020" cy="295" r="10" fill="#231914"/>
+      <path d="M790 390 H1020" stroke="#231914" stroke-width="2" stroke-dasharray="6 8"/>
+      <g transform="translate(800, 130)">
+        <ellipse cx="38" cy="32" rx="28" ry="16" fill="#5c4033" transform="rotate(-18 38 32)"/>
+        <path d="M22 44 C34 30, 44 30, 56 20" stroke="#f5efe6" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </g>
+      <path d="M120 490 Q320 420 560 470 T1080 490" fill="none" stroke="#991b1b" stroke-width="2" opacity="0.35"/>
+      <path d="M100 540 H620" stroke="#231914" stroke-width="1.5" opacity="0.25"/>
+      <rect x="768" y="408" width="90" height="14" rx="3" fill="#991b1b"/>
+      <rect x="870" y="408" width="142" height="14" rx="3" fill="#231914" opacity="0.18"/>
+    </g>
+  <text x="72" y="566" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#231914">Jurnal</text>
+  <text x="72" y="608" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-style="italic" fill="#991b1b">Nusantara</text>
+  <line x1="300" y1="590" x2="640" y2="590" stroke="#231914" stroke-opacity="0.24" stroke-width="1.5"/>
+  <text x="72" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="0.5" fill="#231914" opacity="0.45">LAPORAN EDITORIAL</text>
+  <line x1="72" y1="362" x2="320" y2="362" stroke="#991b1b" stroke-width="3"/>
+  <line x1="72" y1="382" x2="260" y2="382" stroke="#231914" stroke-opacity="0.22" stroke-width="2"/>
+  <line x1="72" y1="402" x2="290" y2="402" stroke="#231914" stroke-opacity="0.16" stroke-width="2"/>
+</svg>
