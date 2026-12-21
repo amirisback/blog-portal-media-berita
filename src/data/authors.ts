@@ -8,7 +8,7 @@ export const AUTHORS: Author[] = [
     beat: "Bisnis Lokal, UMKM & Rantai Pasok",
     location: "Bandung",
     experienceYears: 9,
-    avatar: "/images/authors/nadia-pratama.svg",
+    avatar: "/images/authors/nadia-pratama.webp",
     bio: "Nadia meliput transformasi UMKM daerah, strategi pembiayaan ritel, dan daya saing ekspor komoditas Indonesia sejak 2017. Sebelum bergabung di Jurnal Nusantara, ia meneliti perilaku konsumen menengah di Jawa dan Sumatra.",
     credentials: [
       "S1 Ilmu Ekonomi, Universitas Padjadjaran",
@@ -40,7 +40,7 @@ export const AUTHORS: Author[] = [
     beat: "Teknologi Terapan, Performa Web & Keamanan Siber",
     location: "Jakarta",
     experienceYears: 8,
-    avatar: "/images/authors/raka-wijaya.svg",
+    avatar: "/images/authors/raka-wijaya.webp",
     bio: "Raka berfokus pada adopsi teknologi praktis di perusahaan Indonesia—mulai dari efisiensi operasional berbasis AI, optimasi Core Web Vitals, hingga kesiapan kepatuhan perlindungan data pribadi.",
     credentials: [
       "S1 Teknik Informatika, Institut Teknologi Bandung",
@@ -72,7 +72,7 @@ export const AUTHORS: Author[] = [
     beat: "Ekonomi Kreatif, Media Independen & Talenta Digital",
     location: "Yogyakarta",
     experienceYears: 7,
-    avatar: "/images/authors/sinta-mahendra.svg",
+    avatar: "/images/authors/sinta-mahendra.webp",
     bio: "Sinta menulis tentang ekosistem studio kreatif non-metropolitan, bisnis newsletter independen, dan cara tim produk membangun budaya kerja lintas kota yang tahan banting.",
     credentials: [
       "S1 Ilmu Komunikasi, Universitas Gadjah Mada",

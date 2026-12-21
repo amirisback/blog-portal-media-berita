@@ -10,7 +10,7 @@ import { i18n } from "@/i18n/config";
 const rawSiteUrl = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
 const SITE_URL = rawSiteUrl.replace(/\/+$/, "");
 const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Jurnal Nusantara";
-const DEFAULT_OG_IMAGE = `${SITE_URL}/images/og-jurnal-nusantara.svg`;
+const DEFAULT_OG_IMAGE = `${SITE_URL}/images/og-jurnal-nusantara.webp`;
 
 export const seoConfig = {
   siteUrl: SITE_URL,
